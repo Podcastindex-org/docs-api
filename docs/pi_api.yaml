@@ -2166,12 +2166,24 @@ components:
         type: string
         enum:
           - audiobook
+          - audiobookL
           - blog
+          - blogL
+          - course
+          - courseL
           - film
+          - filmL
+          - mixed
           - music
+          - musicL
           - newsletter
+          - newsletterL
           - podcast
+          - podcastL
+          - publisher
+          - publisherL
           - video
+          - videoL
       example: film
     since:
       name: since

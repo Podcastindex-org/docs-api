@@ -2318,12 +2318,24 @@
           "type": "string",
           "enum": [
             "audiobook",
+            "audiobookL",
             "blog",
+            "blogL",
+            "course",
+            "courseL",
             "film",
+            "filmL",
+            "mixed",
             "music",
+            "musicL",
             "newsletter",
+            "newsletterL",
             "podcast",
-            "video"
+            "podcastL",
+            "publisher",
+            "publisherL",
+            "video",
+            "videoL"
           ]
         },
         "example": "film"
